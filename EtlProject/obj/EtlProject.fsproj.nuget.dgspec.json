@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/bruno/Documents/Insper/Insper 8 semestre/ProgFunc/projeto/EtlProject/EtlProject.fsproj": {}
+  },
+  "projects": {
+    "/home/bruno/Documents/Insper/Insper 8 semestre/ProgFunc/projeto/EtlProject/EtlProject.fsproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/bruno/Documents/Insper/Insper 8 semestre/ProgFunc/projeto/EtlProject/EtlProject.fsproj",
+        "projectName": "EtlProject",
+        "projectPath": "/home/bruno/Documents/Insper/Insper 8 semestre/ProgFunc/projeto/EtlProject/EtlProject.fsproj",
+        "packagesPath": "/home/bruno/.nuget/packages/",
+        "outputPath": "/home/bruno/Documents/Insper/Insper 8 semestre/ProgFunc/projeto/EtlProject/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/bruno/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/lib/dotnet/library-packs": {},
+          "/usr/lib/dotnet/sdk/9.0.114/FSharp/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FSharp.Core": {
+              "include": "Runtime, Compile, Build, Native, Analyzers, BuildTransitive",
+              "target": "Package",
+              "version": "[9.0.101, )",
+              "generatePathProperty": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/9.0.114/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
